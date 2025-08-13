@@ -5,7 +5,7 @@ def open_docs():
     """
     Opens the project documentation in the browser.
     """
-    webbrowser.open("https://github.com")
+    webbrowser.open("https://github.com/luizaaca/photos-downloader")
 
 def show_help():
     """
